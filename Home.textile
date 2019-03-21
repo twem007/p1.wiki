@@ -1,2 +1,2 @@
 Welcome to the p1 wiki!
-"API文档地址":http://htmlpreview.github.io/?https://github.com/twem007/p1/blob/master/docs/wiki/index.html
+"API文档地址":http://megeek.cn/p1/wiki/globals.html
